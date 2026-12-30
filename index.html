@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO Primário -->
+    <title>
+      Shopex | Guitarras, Pedais e Equipamentos de Áudio - Seu Som, Seu Estilo
+    </title>
+    <meta
+      name="description"
+      content="Compre guitarras e pedais de efeito das melhores marcas como Ibanez, Boss, Nux e Joyo na Shopex. Encontre o menor preço para o seu timbre ideal."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://seusite.com.br" />
+
+    <!-- Open Graph / Redes Sociais (WhatsApp, Instagram, Facebook) -->
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Shopex | Guitarras, Pedais e Equipamentos de Áudio"
+    />
+    <meta
+      property="og:description"
+      content="Seu som, seu estilo. Confira ofertas em pedais e guitarras Ibanez, Boss, Nux e Joyo."
+    />
+    <meta property="og:url" content="https://seusite.com.br" />
+    <meta property="og:site_name" content="Shopex" />
+
+    <!-- Pré-conexão para acelerar ícones externos -->
+    <link rel="preconnect" href="https://unpkg.com" />
+    <link rel="stylesheet" href="./css/style.css" />
+
+    <!-- Dados Estruturados (Schema.org) para o Google -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Store",
+        "name": "Shopex",
+        "description": "Loja especializada em instrumentos musicais, guitarras e pedais de efeito Ibanez, Boss, Nux e Joyo.",
+        "slogan": "Seu som, seu estilo",
+        "url": "https://seusite.com.br"
+      }
+    </script>
+  </head>
+  <body>
+    <header>
+      <nav aria-label="Navegação principal">
+        <div class="titleBrand">
+          <h1>
+            Shopex
+            <span style="font-size: 0.5em; display: block"
+              >Guitarras e Pedais de Efeito</span
+            >
+          </h1>
+          <p>SEU SOM, SEU ESTILO</p>
+        </div>
+        <div class="btnLogin">
+          <ion-icon name="person-outline" aria-hidden="true"></ion-icon>
+          <a href="/login" title="Acessar minha conta na Shopex">Login</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Seção de Busca -->
+      <section class="buscarItens" aria-label="Busca de produtos">
+        <div class="boxDivisorInputAndButton">
+          <label
+            for="inputBusca"
+            class="sr-only"
+            style="
+              position: absolute;
+              width: 1px;
+              height: 1px;
+              overflow: hidden;
+            "
+            >Buscar equipamentos musicais</label
+          >
+          <input
+            id="inputBusca"
+            type="search"
+            placeholder="Buscar pedais, guitarras..."
+            aria-label="Buscar produtos"
+          />
+          <button type="button" onclick="buscarProdutos()">Buscar</button>
+        </div>
+        <div class="qtdCategories" aria-live="polite"></div>
+      </section>
+
+      <!-- Seção de Filtros -->
+      <section class="box-search-itens" aria-label="Filtros por marca e preço">
+        <ul class="boxBtnFilter">
+          <li class="btnFiltro"><button type="button">Geral</button></li>
+          <li class="btnFiltro"><button type="button">Ibanez</button></li>
+          <li class="btnFiltro"><button type="button">Boss</button></li>
+          <li class="btnFiltro"><button type="button">Nux</button></li>
+          <li class="btnFiltro"><button type="button">Joyo</button></li>
+        </ul>
+        <button type="button" class="menorPreco">Menor Preço</button>
+      </section>
+
+      <!-- Vitrine de Produtos -->
+      <section aria-label="Catálogo de produtos">
+        <ul class="products"></ul>
+      </section>
+    </main>
+
+    <!-- Modal de Alerta (com role="dialog" para acessibilidade) -->
+    <div
+      class="alertMsg elementHidden"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTitle"
+    >
+      <div class="modalAlert">
+        <div class="boxMsg">
+          <ion-icon name="alert-circle-outline" aria-hidden="true"></ion-icon>
+          <h2 id="modalTitle">Aviso Shopex</h2>
+          <p class="msg">
+            Nenhum produto foi encontrado <br />
+            para a sua busca!
+          </p>
+          <button type="button" class="close" onclick="closeModal()">
+            Fechar
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scripts otimizados para não travar o carregamento visual -->
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"
+    ></script>
+    <script src="./produtos.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,242 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family: sans-serif;
+}
+
+body{
+    position: relative;
+}
+
+/* ===============CLASSES ESPECIAIS============= */
+.elementHidden{
+    display: none;
+}
+header{
+    background-color: green;
+    background-color: rgb(15, 15, 15);
+    height: 100px;
+    margin-bottom: 30px;
+}
+
+header nav{
+    background-color: rgb(15, 15, 15);
+    width: 80%;
+    height: 100px;
+    margin-inline: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header nav h1{
+    color: orangered;
+}
+
+header nav p{
+    color: rgb(105, 105, 105);
+    font-size: 0.6rem;
+}
+
+header nav .btnLogin{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+header nav .btnLogin ion-icon{
+    color: white;
+}
+
+header nav .btnLogin a{
+    color: white;
+}
+
+.box-search-itens{
+ 
+    display: flex;
+   justify-content: center;
+   padding: 1rem;
+    align-items: center;
+    width: 80%;
+    margin-inline: auto;
+}
+
+.buscarItens{
+   
+    width: 80%;
+    margin-inline: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.buscarItens .boxDivisorInputAndButton{
+    width: 70%;
+}
+
+.buscarItens .boxDivisorInputAndButton input{
+    width: 70%;
+    padding: 0.7rem;
+}
+.buscarItens .boxDivisorInputAndButton button{
+    border-radius: 4px;
+    width: 25%;
+    padding: 0.8rem;
+    border-radius: 4px;
+    border: none;
+    background-color: orangered;
+    color: white;
+    font-weight: bold;
+}
+
+
+
+.menorPreco{
+    background-color: orangered;
+    color: white;
+    padding: 0.5rem;
+    border-radius: 5px;
+    font-size: 0.6rem;
+}
+
+.qtdCategories{
+    font-size: 1.2rem;
+    justify-content: center;
+    align-items: center;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    padding: 0.5rem;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.2rem;
+}
+
+.qtdCategories span{
+    color: orangered;
+    font-weight: bold;
+}
+
+.box{
+    color: orangered;
+    font-size: 1.9rem;
+}
+
+.boxBtnFilter{
+   
+    width: 90%;
+    margin-inline: auto;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content:left;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.boxBtnFilter li{
+    background-color: rgb(238, 238, 238);
+   box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    padding: 0.5rem;
+    border-radius: 5px;
+    font-size: 0.6rem;
+    width: 5.5rem;
+    text-align: center;
+}
+
+.boxBtnFilter li:first-child{
+    background-color: #ff5c00;
+    color: white;
+}
+
+.products{
+   
+    width: 80%;
+    margin-inline: auto;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.product{
+    width: 210px;
+    height: 310px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0.2rem;
+    border: 1px solid lightgrey;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    border-radius: 8px;
+    transition: .3s;
+   margin-bottom: 10px;
+}
+
+.product:hover{
+    transform:translateY(-5px);
+}
+
+.product img{
+    width: 100px;
+    height: 190px;
+    object-fit: cover;
+    margin-bottom: 15px;
+    
+}
+
+.product .price{
+    color: orangered;
+}
+
+
+.modalAlert{
+    background-color: rgba(0, 0, 0, 0.685);
+    position: absolute;
+    width: 100%;
+    height: 100vh;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.modalAlert .boxMsg{
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 9px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.modalAlert .boxMsg ion-icon{
+    color: orangered;
+    font-size: 2.5rem;
+}
+
+.modalAlert .boxMsg h2{
+    margin-bottom: 15px;
+}
+
+.modalAlert .boxMsg .msg{
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.modalAlert .boxMsg .close{
+    background-color: orangered;
+    width: 30%;
+    text-align: center;
+    color: white;
+    padding: 0.5rem;
+    border-radius: 4px;
+}
+
