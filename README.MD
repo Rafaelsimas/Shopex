@@ -1,5 +1,5 @@
 <div align="center">
-🎸 Shopex
+Shopex
 Your sound. Your style.
 A guitar pedal storefront built with vanilla JavaScript — live search, brand filters,
 price sorting and dynamic product rendering. No frameworks. Just the fundamentals, done right.
